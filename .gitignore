@@ -1,0 +1,49 @@
+@'
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment / secrets
+.env
+*.env
+
+# Build / packaging
+build/
+dist/
+*.egg-info/
+
+# Tools / IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Caches / logs
+.cache/
+*.log
+log.txt
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Streamlit
+.streamlit/
+
+# Data (keep examples small; put real data under /data and ignore it)
+data/
+uploads/
+*.sqlite3
+*.db
+
+# Excel—keep only tiny samples in sample_data/
+*.xlsx
+'@ | Set-Content .gitignore
